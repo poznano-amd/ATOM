@@ -10,6 +10,10 @@ on:
     - cron: '0 17 * * *'
   workflow_dispatch:
     inputs:
+      glm-5-2-fp8:
+        description: "Benchmark GLM-5.2-FP8"
+        type: boolean
+        default: true
       deepseek-r1-0528:
         description: "Benchmark DeepSeek-R1-0528 (+ MTP3)"
         type: boolean
